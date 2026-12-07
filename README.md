@@ -1,5 +1,7 @@
 # influx crypto trader [![Build Status](https://travis-ci.org/clementpl/influx-crypto-trader.svg?branch=master)](https://travis-ci.org/clementpl/influx-crypto-trader) [![Coverage Status](https://coveralls.io/repos/github/clementpl/influx-crypto-trader/badge.svg?branch=master)](https://coveralls.io/github/clementpl/influx-crypto-trader?branch=master)
 
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/influx-crypto-trader.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/influx-crypto-trader`.
+
 ## Description
 
 Dependencie => [influx crypto watcher](https://github.com/clementpl/influx-crypto-watcher)
